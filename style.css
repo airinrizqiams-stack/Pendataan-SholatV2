@@ -4,13 +4,16 @@ body {
   background: linear-gradient(135deg, #66eaa6, #d278ed);
   background-attachment: fixed;
   min-height: 100vh;
+  display: flex;
+  justify-content: center;
 }
 
 .app {
+  width: 95%;
   max-width: 420px;
-  width: 90%;
-  margin: 20px auto;
-  padding: 10px;
+  padding: 15px;
+  margin-top: 30px;
+  margin-bottom: 40px;
 }
 
 .header {
@@ -19,58 +22,79 @@ body {
   margin-bottom: 15px;
 }
 
+.header h2 {
+  margin: 0;
+}
+
+.header p {
+  margin: 0;
+  opacity: 0.8;
+}
+
 .card {
   background: white;
-  padding: 20px;
+  padding: 18px;
   border-radius: 15px;
   box-shadow: 0 5px 15px rgba(0,0,0,0.2);
 }
 
 input, select {
   width: 100%;
-  padding: 10px;
+  padding: 12px;
   margin: 8px 0;
-  border-radius: 8px;
+  border-radius: 10px;
   border: 1px solid #ddd;
   box-sizing: border-box;
+  font-size: 15px;
 }
 
 button {
   width: 100%;
-  padding: 10px;
+  padding: 12px;
   border: none;
-  border-radius: 8px;
+  border-radius: 10px;
   background: #8296f4;
   color: white;
   font-weight: bold;
   cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
 }
 
 button:hover {
-  background: #5c6df2;
+  background: red;
 }
 
 .search {
-  margin-top: 10px;
+  margin-top: 12px;
 }
 
 .rekap {
   display: flex;
   gap: 10px;
-  margin-top: 10px;
+  margin-top: 12px;
 }
 
 .box {
   flex: 1;
   padding: 12px;
-  border-radius: 10px;
+  border-radius: 12px;
   color: white;
   text-align: center;
+  font-size: 14px;
 }
 
-.sholat-box { background: #38a451; }
-.tidak-box { background: #e1c50e; }
-.haid-box { background: #f61225; }
+.sholat-box {
+  background: #38a451;
+}
+
+.tidak-box {
+  background: #e1c50e;
+}
+
+.haid-box {
+  background: #f61225;
+}
 
 ul {
   padding: 0;
@@ -79,7 +103,7 @@ ul {
 li {
   list-style: none;
   background: white;
-  margin-top: 10px;
+  margin-top: 12px;
   padding: 12px;
   border-radius: 12px;
   font-size: 14px;
@@ -87,22 +111,13 @@ li {
 }
 
 .hapus {
-  margin-top: 10px;
+  margin-top: 20px;
   background: black;
+  border-radius: 10px;
 }
 
 .hapus:hover {
   background: #333;
-}
-
-@media (max-width: 480px) {
-  .header h2 {
-    font-size: 20px;
-  }
-
-  input, select, button {
-    font-size: 14px;
-  }
 }
 
 @media (min-width: 768px) {
